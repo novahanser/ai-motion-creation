@@ -16,7 +16,7 @@
 | [《GAME CHANGER》AE 图层版](projects/game-changer/README.md) | After Effects | 图层版工程、素材及制作记录 |
 | [阈限场景工程](projects/limen/README.md) | Blender | 阈限场景的 Blender 工程、贴图与说明 |
 | [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 工程、三维场景与代理序列 |
-| [Camellia 曲目主题壁纸](projects/camellia-wallpapers/README.md) | PNG 壁纸 | 5 张 1600 × 900 壁纸 |
+| [Camellia 曲目主题壁纸](projects/camellia-wallpapers/README.md) | 直接代码渲染制作 | Y2K/Metal Heart 风格设计 |
 
 ## Skill
 
