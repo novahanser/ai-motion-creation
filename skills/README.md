@@ -7,7 +7,7 @@
 | [motion-design-judgment](motion-design-judgment/SKILL.md) | 动态设计、字体、构图与动效的分析和判断方法 | [《Exoplanetary Mirage》小样](../projects/exoplanetary-mirage/README.md) |
 | [longscroll-collage-motion](longscroll-collage-motion/SKILL.md) | 长卷拼贴动效的分析、设计、AE 搭建与复刻方法 | [《rollback/Q》复刻练习](../projects/rollback-q/README.md) |
 | [ae-motion-craft](ae-motion-craft/SKILL.md) | 工程搭建、关键帧、Blender 合成和逐帧验证，附通用脚本 | — |
-| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | 白色光核、中性铬、钴蓝点缀与二维拼贴的主视觉设计方法 | — |
+| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart 风格设计 | — |
 
 根目录的旧 Skill 副本保留用于兼容已有链接；后续维护以分类目录中的版本为准。旧 Skill 的参考实现见 [rollback-replica](../projects/rollback-q/rollback-replica/README.md)，使用时还需对应的素材、工具和环境；详见项目说明。
 

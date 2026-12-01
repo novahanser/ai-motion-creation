@@ -16,7 +16,7 @@ This repository collects AI-assisted creative projects and reusable skills devel
 | [*GAME CHANGER* layered AE project](projects/game-changer/README.md) | After Effects | Layered project files, assets and production notes |
 | [Liminal scene project](projects/limen/README.md) | Blender | Blender project, textures and documentation |
 | [*Looking for Edge of Ground* (大地の閾を探して)](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | Music video project, 3D scenes and proxy sequences |
-| [Camellia track-inspired wallpapers](projects/camellia-wallpapers/README.md#english) | PNG wallpapers | Five 1600 × 900 wallpapers |
+| [Camellia track-inspired wallpapers](projects/camellia-wallpapers/README.md#english) | Rendered directly with code | Y2K/Metal Heart style design |
 
 ## Skills
 
@@ -27,6 +27,6 @@ These skills are in development and testing.
 | [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | Evaluate motion design, typography and layout | [*Exoplanetary Mirage*](projects/exoplanetary-mirage/README.md) |
 | [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | Analyse, design and build long-scroll collage motion in After Effects | [*rollback/Q*](projects/rollback-q/README.md) |
 | [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | Build After Effects motion graphics, composite Blender renders and deliver project files | — |
-| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Design key visuals using a white light core, neutral chrome, cobalt accents and layered 2D collage | — |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart style design | — |
 
 See the [Skill index](skills/README.md) for more details.

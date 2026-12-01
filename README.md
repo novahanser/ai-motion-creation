@@ -27,6 +27,6 @@
 | [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | 动态设计、排版与动效的分析及判断方法 | [《Exoplanetary Mirage》](projects/exoplanetary-mirage/README.md) |
 | [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | 长卷拼贴动效的分析、设计与 After Effects 复刻方法 | [《rollback/Q》](projects/rollback-q/README.md) |
 | [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | After Effects 动效制作、Blender 合成、渲染和工程交付 | — |
-| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | 白色光核、中性铬、钴蓝点缀与二维拼贴的主视觉设计方法 | — |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart 风格设计 | — |
 
 更多说明及后续 Skill 的整理方式见 [Skill 索引](skills/README.md)。
