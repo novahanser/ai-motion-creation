@@ -4,6 +4,8 @@
 
 [B 站主页](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
 
+[English](README.en.md)
+
 ## 项目
 
 | 项目 | 类型 | 内容 |
@@ -14,6 +16,7 @@
 | [《GAME CHANGER》AE 图层版](projects/game-changer/README.md) | After Effects | 图层版工程、素材及制作记录 |
 | [阈限场景工程](projects/limen/README.md) | Blender | 阈限场景的 Blender 工程、贴图与说明 |
 | [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 工程、三维场景与代理序列 |
+| [Camellia 曲目主题壁纸](projects/camellia-wallpapers/README.md) | PNG 壁纸 | 5 张 1600 × 900 壁纸 |
 
 ## Skill
 
@@ -24,5 +27,6 @@
 | [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | 动态设计、排版与动效的分析及判断方法 | [《Exoplanetary Mirage》](projects/exoplanetary-mirage/README.md) |
 | [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | 长卷拼贴动效的分析、设计与 After Effects 复刻方法 | [《rollback/Q》](projects/rollback-q/README.md) |
 | [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | After Effects 动效制作、Blender 合成、渲染和工程交付 | — |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | 白色光核、中性铬、钴蓝点缀与二维拼贴的主视觉设计方法 | — |
 
 更多说明及后续 Skill 的整理方式见 [Skill 索引](skills/README.md)。
