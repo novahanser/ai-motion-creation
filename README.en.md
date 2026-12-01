@@ -1,6 +1,6 @@
 # AI-Assisted Creative Projects and Skills
 
-[简体中文](README.md)
+**Language / 语言：[简体中文 →](README.md) | English**
 
 This repository collects AI-assisted creative projects and reusable skills developed during analysis, design and production. Each project page describes its background, tools, use of AI and how to work with the project files.
 

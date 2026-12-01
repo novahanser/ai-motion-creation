@@ -1,10 +1,10 @@
 # AI 辅助创作项目与 Skill
 
+**语言 / Language：简体中文 | [English →](README.en.md)**
+
 这里收录使用 AI 辅助完成的创作项目工程，以及在分析、设计和制作过程中整理的 Skill。每个项目的背景、所用工具、AI 使用情况和工程使用方法，见对应的项目说明。
 
 [B 站主页](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
-
-[English](README.en.md)
 
 ## 项目
 
