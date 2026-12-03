@@ -16,7 +16,7 @@ This repository collects AI-assisted creative projects and reusable skills devel
 | [*GAME CHANGER* layered AE project](projects/game-changer/README.md) | After Effects | Layered project files, assets and production notes |
 | [*Limen* (liminal scene project)](projects/limen/README.md) | Blender | Blender project, textures and documentation |
 | [*Looking for Edge of Ground* (大地の閾を探して)](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | Music video project, 3D scenes and proxy sequences |
-| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english) | Rendered directly with code | Y2K/Metal Heart style design |
+| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english)<br>[Round 18 image ZIP](projects/camellia-wallpapers/round-18-design-studies.zip?raw=true) | Rendered directly with code | Y2K/Metal Heart style design |
 
 ## Skills
 
