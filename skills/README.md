@@ -13,4 +13,4 @@
 
 后续添加 Skill 时，可使用 `skills/<skill-name>/SKILL.md` 的结构，并把该 Skill 需要的参考文档或脚本放在同一目录下。使用时可将 Skill 文件及其引用的配套资料一同提供给支持 Skill 的 AI 助手，或按所用工具的说明导入。
 
-可下载打包版本：[motion-design-judgment.skill](motion-design-judgment.skill) · [longscroll-collage-motion.skill](longscroll-collage-motion.skill) · [ae-motion-craft.skill](ae-motion-craft.skill) · [chrome-light-core.zip](https://github.com/novahanser/ai-motion-creation/releases/download/camellia-wallpapers/chrome-light-core.zip)。打包版本不含测试用例；需要测试时请使用完整的 Skill 目录。
+可下载打包版本：[motion-design-judgment.skill](motion-design-judgment.skill) · [longscroll-collage-motion.skill](longscroll-collage-motion.skill) · [ae-motion-craft.skill](ae-motion-craft.skill) · [chrome-light-core.zip](chrome-light-core.zip?raw=true)。打包版本不含测试用例；需要测试时请使用完整的 Skill 目录。

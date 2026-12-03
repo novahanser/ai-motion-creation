@@ -14,9 +14,9 @@ This repository collects AI-assisted creative projects and reusable skills devel
 | [*Exoplanetary Mirage* motion design study v6](projects/exoplanetary-mirage/README.md) | After Effects | Motion design project files and assets |
 | [*Cuidu* (翠杜) prompts and workflow](projects/cuidu/README.md) | ComfyUI / prompts | H3 workflow template and shot prompts |
 | [*GAME CHANGER* layered AE project](projects/game-changer/README.md) | After Effects | Layered project files, assets and production notes |
-| [Liminal scene project](projects/limen/README.md) | Blender | Blender project, textures and documentation |
+| [*Limen* (liminal scene project)](projects/limen/README.md) | Blender | Blender project, textures and documentation |
 | [*Looking for Edge of Ground* (大地の閾を探して)](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | Music video project, 3D scenes and proxy sequences |
-| [Camellia track-inspired wallpapers](projects/camellia-wallpapers/README.md#english) | Rendered directly with code | Y2K/Metal Heart style design |
+| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english) | Rendered directly with code | Y2K/Metal Heart style design |
 
 ## Skills
 
