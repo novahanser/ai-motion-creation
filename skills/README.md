@@ -2,6 +2,8 @@
 
 这里整理仓库中的 AI 助手 Skill。每份 Skill 记录适用场景、思路和操作方法。
 
+原创 Skill 说明采用 CC BY-NC 4.0，随附原创脚本采用 PolyForm Noncommercial 1.0.0。使用范围与署名见[许可说明](../LICENSE.md)。
+
 | Skill | 说明 | 相关项目 |
 | --- | --- | --- |
 | [motion-design-judgment](motion-design-judgment/SKILL.md) | 动态设计、字体、构图与动效的分析和判断方法 | [《Exoplanetary Mirage》小样](../projects/exoplanetary-mirage/README.md) |

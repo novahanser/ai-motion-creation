@@ -2,6 +2,11 @@
 
 **语言 / Language：简体中文 | [English →](README.en.md)**
 
+[![制作工具](https://img.shields.io/badge/Tools-After%20Effects%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#项目)
+[![动效设计 Skill](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.md)
+[![作品与文档许可](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
+[![代码许可](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
+
 这里收录使用 AI 辅助完成的创作项目工程，以及在分析、设计和制作过程中整理的 Skill。每个项目的背景、所用工具、AI 使用情况和工程使用方法，见对应的项目说明。
 
 [B 站主页](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
@@ -30,3 +35,7 @@
 | [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart 风格设计 | — |
 
 更多说明及后续 Skill 的整理方式见 [Skill 索引](skills/README.md)。
+
+## 使用许可
+
+原创作品、文档和 Skill 说明采用 CC BY-NC 4.0，原创代码采用 PolyForm Noncommercial 1.0.0。**商业或盈利用途须另行取得授权。** 署名要求、第三方素材范围和完整条款见[许可说明](LICENSE.md)。
