@@ -1,6 +1,9 @@
 # 《GAME CHANGER》图层版
 
-**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+**简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+
+**制作工具**　After Effects<br>
+关联 Skill · [AE 动效制作](../../skills/ae-motion-craft/SKILL.md)
 
 这个 After Effects 工程把界面、文字和部分动效拆成可编辑图层，复杂画面沿用 PNG 序列。主合成 `GAME_CHANGER_成片` 为 1920 × 1080、30 fps、21.4 秒，共 642 帧，工程位深为 16 位。
 
@@ -68,7 +71,3 @@
 ## 署名与使用
 
 原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。工程中的音乐等第三方内容按各自条款使用。
-
----
-
-English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

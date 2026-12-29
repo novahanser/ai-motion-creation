@@ -17,13 +17,12 @@
   颗粒度     原图和 3×3 中值后的图亮度差大于 24 的像素占比。读成抖动、噪点、发丝线有多少。
   密中比     按短边 8 等分切方格，格里强边密度的最大值 ÷ 中位数。只是看疏密反差。
 
-试过但弃用的：颜色压 12 档数块。照片纹理（布纹、暗部噪点）会碎成上万个小色块，
-照片多的图反而比拼得最碎的图多，量的是纹理不是料片，所以改成按亮度四档、先中值。
+布纹、暗部噪点等照片纹理容易被拆成许多小块。先用中值滤波，再按亮度分成四档，可以减轻这类误差。
 
 量不到的：块的「意思」（一片照片碎片和一块平涂在数上可能一样）；三维渲染的面和拼贴的片分不开；
 颗粒噪点会抬高边缘密度和小块数，中值只能去掉一部分；字和发丝线会被算成很多小块；
 层数（压了几层）完全量不到；亮度只切四档，亮度相近的相邻两片会被并成一块，数会偏少；细线、细网点、只差一档的纹先被中值滤掉，数不上。
-默认缩到短边 1200；几张图要比，就用同一个 --短边（试做里后来一律用 900）。
+默认缩到短边 1200；几张图要比，就用同一个 --短边。
 只用 Pillow 和 numpy。
 """
 import sys
@@ -127,7 +126,7 @@ def find_densest(path, short, side):
             if best is None or v > best[0]:
                 best = (v, x, y)
     v, x, y = best
-    print(f"{path}  缩到短边 {short} 后尺寸 {w}x{h}；最密 {side}x{side} 窗 x{x} y{y} 边缘密度 {v / side / side:.3f}")
+    print(f"缩到短边 {short} 后尺寸 {w}x{h}；最密 {side}x{side} 窗 x{x} y{y} 边缘密度 {v / side / side:.3f}")
 
 
 def main():
@@ -142,7 +141,8 @@ def main():
             i = args.index("--短边"); short = int(args[i + 1]); del args[i:i + 2]
         if "--边" in args:
             i = args.index("--边"); side = int(args[i + 1]); del args[i:i + 2]
-        for p in args:
+        for index, p in enumerate(args, 1):
+            print(f"图 {index}", end=" ")
             find_densest(p, short, side)
         return
     if "--短边" in args:
@@ -152,7 +152,7 @@ def main():
     if not args:
         raise SystemExit(__doc__)
     keys = None
-    for p in args:
+    for index, p in enumerate(args, 1):
         im = load(p, short)
         if win:
             im = im.crop(win)
@@ -161,7 +161,7 @@ def main():
             keys = list(r)
             print("| 图 | " + " | ".join(keys) + " |")
             print("|---" * (len(keys) + 1) + "|")
-        name = p.replace("\\", "/").split("/")[-1]
+        name = f"图 {index}"
         print(f"| {name} | " + " | ".join(f"{r[k]:.3f}" if r[k] < 100 else f"{r[k]:.0f}" for k in keys) + " |", flush=True)
 
 

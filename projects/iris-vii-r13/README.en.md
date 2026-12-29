@@ -1,6 +1,9 @@
-# magical, very magical world 片段测试
+# magical, very magical world · Animation excerpt
 
 [简体中文](README.md) · **English**　｜　[Home](../../README.en.md) · [Projects](../README.en.md) · [Skills](../../skills/README.en.md) · [Downloads](../../downloads/README.en.md)
+
+**Tools**　Python / OpenGL<br>
+Related skills · [Collage layout](../../skills/design-constructed-collage/SKILL.md) · [Graphic motion](../../skills/compose-graphic-motion/SKILL.md) · [Storyboarding to music](../../skills/direct-rhythm-pv/SKILL.md)
 
 [![Star post · a swallow, an iris and twelve delivery marks](covers/IRIS-VII-R13-16x9.jpg)](covers/IRIS-VII-R13-16x9.jpg)
 

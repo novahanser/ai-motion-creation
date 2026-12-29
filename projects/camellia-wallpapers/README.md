@@ -2,7 +2,10 @@
 
 **简体中文** · [English](#english)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
-这组非官方壁纸以 Camellia 的五首曲目为主题，用代码渲染 Y2K/Metal Heart 风格的主视觉。每张壁纸均为 1600 × 900 像素的 PNG，另有一组曲目主视觉与光核练习可单独下载。
+**制作工具**　Python<br>
+关联 Skill · [铬材质与光核](../../skills/design-chrome-cobalt-light-core/SKILL.md)
+
+这组非官方壁纸以 Camellia 的五首曲目为主题，用 Python 渲染 Y2K/Metal Heart 风格的主视觉。每张壁纸均为 1600 × 900 像素的 PNG，另有一组曲目主视觉与光核练习可单独下载。
 
 ## 下载与文件
 
@@ -14,7 +17,7 @@
 
 ## 打开与检查
 
-解压所选 ZIP 后，用图像查看器按文件编号浏览。主视觉练习中的《Nacreous Snowmelt》和《CICADA3302》以 Camellia 的曲目为主题。[壁纸发布页](https://github.com/novahanser/ai-motion-creation/releases/tag/camellia-wallpapers)还保留了早期的 `chrome-light-core.zip`。需要独立 Skill 时请从 [Skill 索引](../../skills/README.md)选择当前版本。
+解压所选 ZIP 后，用图像查看器按文件编号浏览。主视觉练习中的《Nacreous Snowmelt》和《CICADA3302》以 Camellia 的曲目为主题。[壁纸发布页](https://github.com/novahanser/ai-motion-creation/releases/tag/camellia-wallpapers)还保留了早期的 `chrome-light-core.zip`。要制作同类材质，可按 [Skill 索引](../../skills/README.md)安装独立的[铬材质与光核 Skill](../../skills/design-chrome-cobalt-light-core/SKILL.md)。
 
 ## 壁纸曲目
 
@@ -36,7 +39,10 @@
 
 ### Camellia Song Design Studies
 
-Five unofficial wallpapers take their cues from Camellia tracks. Each design was rendered in code as a 1600 × 900 PNG in a Y2K/Metal Heart style.
+**Tools**　Python<br>
+Related skill · [Chrome and light cores](../../skills/design-chrome-cobalt-light-core/SKILL.md)
+
+Five unofficial wallpapers take their cues from Camellia tracks. Python scripts rendered each design as a 1600 × 900 PNG in a Y2K/Metal Heart style.
 
 ### Downloads and files
 
@@ -48,7 +54,7 @@ Five unofficial wallpapers take their cues from Camellia tracks. Each design was
 
 ### Open and check
 
-Extract the ZIP and open the numbered images in a viewer. The visual studies include designs based on Camellia’s “Nacreous Snowmelt” and “CICADA3302”. The [wallpaper release](https://github.com/novahanser/ai-motion-creation/releases/tag/camellia-wallpapers) also includes an older `chrome-light-core.zip`. For the current skill package, use the [skill index](../../skills/README.en.md).
+Extract the ZIP and open the numbered images in a viewer. The visual studies include designs based on Camellia’s “Nacreous Snowmelt” and “CICADA3302”. The [wallpaper release](https://github.com/novahanser/ai-motion-creation/releases/tag/camellia-wallpapers) also includes an older `chrome-light-core.zip`. For similar materials, use the standalone [chrome and light core skill](../../skills/design-chrome-cobalt-light-core/SKILL.md) in the [skill index](../../skills/README.en.md).
 
 ### Credits and use
 

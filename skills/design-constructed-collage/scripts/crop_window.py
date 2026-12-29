@@ -4,7 +4,7 @@
   python3 -I crop_window.py <图的路径> <x0> <y0> <x1> <y1> [--放大 2] [--出 目录]
 坐标是这张图自己的像素，左上角为原点，右、下不含。
 只读原图；不调色、不锐化。--放大 只做整数倍的最近邻放大（每个像素变成方块），不是补图。
-输出路径会打印出来，再用 Read 打开它。
+用输出文件的尺寸和裁框坐标核对结果。
 """
 import os
 import sys
@@ -50,12 +50,21 @@ def main() -> None:
     if scale > 1:
         piece = piece.resize((piece.width * scale, piece.height * scale), Image.NEAREST)
     os.makedirs(out_dir, exist_ok=True)
-    stem = os.path.splitext(os.path.basename(src))[0]
+    stem = "crop"
     name = f"{stem}__x{x0}_y{y0}_x{x1}_y{y1}" + (f"_放大{scale}" if scale > 1 else "") + ".png"
     out = os.path.join(out_dir, name)
-    piece.save(out)
+    piece.info.clear()
+    n = 0
+    while True:
+        try:
+            with open(out, "xb") as stream:
+                piece.save(stream, format="PNG")
+            break
+        except FileExistsError:
+            n += 1
+            out = os.path.join(out_dir, name[:-4] + f"_{n}.png")
     print(f"原图 {w}x{h}；裁框 x {x0}–{x1}，y {y0}–{y1}；输出 {piece.width}x{piece.height}")
-    print(out)
+    print("Saved", os.path.basename(out))
 
 
 if __name__ == "__main__":

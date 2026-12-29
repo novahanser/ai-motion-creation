@@ -2,6 +2,9 @@
 
 **简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
+**制作工具**　Python / C++ / After Effects<br>
+关联 Skill · [冰晶动态设计](../../skills/ice-motion-design/SKILL.md)
+
 [![Cryogenic · 冰晶、蝶翼与标题字](Covers/Cryogenic_16x9.jpg)](Covers/Cryogenic_16x9.png)
 
 瞳孔、蝶翼、晶面和表盘依次接住开场的四个重音。画面切到水下，圆环从人物身后退开。霜纹沿着标题笔画生长，最后一只冰蝶从手心飞走。

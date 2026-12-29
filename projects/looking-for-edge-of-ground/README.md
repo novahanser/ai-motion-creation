@@ -1,6 +1,9 @@
 # 《大地の閾を探して》
 
-**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+**简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+
+**制作工具**　After Effects / Blender / ComfyUI<br>
+关联 Skill · [AE 动效制作](../../skills/ae-motion-craft/SKILL.md)
 
 《大地の閾を探して -Looking for Edge of Ground-》的可编辑 PV 工程使用 After Effects、Blender 和 ComfyUI 制作。轻量版保留主工程、两份 AE 子工程和六个 Blender 场景，可用 25 套代理序列预览和试渲。
 
@@ -31,7 +34,3 @@
 字体许可随对应文件提供。包内说明将网点纸纹理的授权和隧道场景所用 HDRI 的具体来源列为待确认事项。原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。
 
 [查看发布说明](https://github.com/novahanser/ai-motion-creation/releases/tag/looking-for-edge-of-ground-20261127)
-
----
-
-English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

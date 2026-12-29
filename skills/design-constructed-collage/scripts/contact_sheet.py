@@ -6,7 +6,7 @@
 默认每张缩到同一个高度。加 --等面积 时每张缩到同一个面积（等于「高×高」那么大），
 横幅、竖幅、方幅放在一起时各占一样多的地方，上下居中。
 
-导出前检查图名和裁切范围。
+未指定名称时用中性编号标注。只使用有权处理的图片。
 """
 import sys
 
@@ -19,7 +19,7 @@ import os
 _FONTS = [os.environ.get("CJK_FONT", ""),
           "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
           "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
-          os.path.join(os.getenv("WINDIR", "C:" + os.sep + "Windows"), "Fonts", "msyh.ttc"), os.path.join(os.getenv("WINDIR", "C:" + os.sep + "Windows"), "Fonts", "simhei.ttf"),
+          *(os.path.join(os.environ["WINDIR"], "Fonts", font) for font in ("msyh.ttc", "simhei.ttf") if os.environ.get("WINDIR")),
           "/System/Library/Fonts/PingFang.ttc", "/System/Library/Fonts/Hiragino Sans GB.ttc"]
 
 
@@ -53,7 +53,7 @@ def main():
             i += 1
         else:
             path, _, name = args[i].partition("=")
-            items.append((path, name or path))
+            items.append((path, name or f"Image {len(items)+1}"))
             i += 1
     gap = round(height * 0.05)
     pad = round(height * 0.06)
@@ -78,7 +78,7 @@ def main():
         d.text((x, pad + row_h + round(label_h * 0.3)), name, fill=(40, 44, 52), font=font)
         x += im.width + gap
     sheet.save(out, quality=90)
-    print(out, sheet.size)
+    print("Saved", sheet.size)
 
 
 if __name__ == "__main__":

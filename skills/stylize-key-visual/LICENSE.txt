@@ -1,0 +1,13 @@
+Copyright 2026 novahanser
+
+Original artwork, documentation and Skill instructions
+CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Original scripts and software
+PolyForm Noncommercial License 1.0.0
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+Required Notice: Copyright 2026 novahanser (https://github.com/novahanser)
+
+Commercial use requires separate permission. Third-party rights remain with their respective holders.

@@ -44,13 +44,13 @@ def html(data):
     blob=json.dumps(data,separators=(',',':'),allow_nan=False,ensure_ascii=True).replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026')
     return TEMPLATE.replace('__RAW__',blob)
 def selftest():
-    def r(i,t,x,ok='ok',shot='</script>测点'):
+    def r(i,t,x,ok='ok',shot='测点'):
         return dict(source='test',shot=shot,anchor='A',frame=i,t=t,x=x,y=0,status=ok)
     rows=[r(8,.2,0),r(9,.225,5),r(10,.3,0),r(11,.4,0,'hidden'),r(12,.5,9),r(13,.6,9),r(14,.7,1,shot='open'),r(15,.8,-1,shot='open')]
     out=chart(rows,[dict(source='test',exit=rows[0]['shot'],out_key='A',last=13,enter='open',in_key='A',first=14)])
     x=out['tracks'];assert len(x)==3 and x[0]['drift']==0 and x[0]['path']==10
     assert abs(x[0]['samples'][1][0]-.025)<1.e-7 and x[1]['first_100ms_share'] is None and out['cuts'][0][:3]==[1,2,None]
-    assert '</script>测点' not in html(out) and html(out).count('</script>')==2
+    assert '</script>测点' not in html({'probe':'</script>测点'}) and html(out).count('</script>')==2
     try:chart([r(2,.4,0),r(3,.3,7)])
     except ValueError:pass
     else:raise AssertionError('non-increasing time')
@@ -74,20 +74,20 @@ def main():
     page=html(data)
     args.out.parent.mkdir(exist_ok=True,parents=True)
     args.out.write_text(page,encoding='utf8')
-    print(len(data['tracks']),'paths',len(data['cuts']),'cuts',args.out.name)
+    print(len(data['tracks']),'paths',len(data['cuts']),'cuts')
 TEMPLATE=r'''<!doctype html>
 <html lang="zh-Hans"><meta charset="utf-8"><title>路程与节拍</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <style>
-:root{--ink:#122f34;--paper:#faf7ed;--a:#006f66;--b:#ba3b13;--key:#f4e886;--rule:#c4cac0;--mono:'Cascadia Mono',Consolas,monospace;--serif:Georgia,'Songti SC','Noto Serif CJK SC',SimSun,serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,'Microsoft YaHei',sans-serif}main{max-width:1280px;margin:auto;padding:18px clamp(12px,4vw,60px) 45px}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}button,select,input{font:inherit;color:inherit;accent-color:var(--a)}button,select{min-height:38px;font-size:.94rem;border:1px solid var(--rule);background:transparent;padding:6px 12px;border-radius:3px;cursor:pointer}button[aria-pressed=true],button:hover,button.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}button.primary:hover{background:var(--a)}:focus-visible{outline:3px solid #685be8;outline-offset:2px}select{appearance:none;padding-right:32px;max-width:100%;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(45deg,transparent 49%,currentColor 50% 69%,transparent 71%) calc(100% - 16px) center/6px 7px no-repeat,linear-gradient(135deg,transparent 30%,currentColor 32% 49%,transparent 51%) calc(100% - 10px) center/6px 7px no-repeat}option{color:var(--ink);background:var(--paper)}h1,h2,p{margin:0}h1{font:700 clamp(1.65rem,3.1vw,2.5rem)/1.35 var(--serif);letter-spacing:.04em}h2{font-size:1.04rem}.mast,.wrap,.heading,.read{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.mast,.heading,.read{justify-content:space-between}.mast{padding:0 0 13px;border-bottom:2px solid}.mast small,.mono,output,.count,td{font:500 .91rem/1.5 var(--mono);font-variant-numeric:tabular-nums}.mast svg{width:47px;height:39px;flex:none}.mast b{font:italic 700 1.6rem/1 Georgia}.mast small{letter-spacing:.07em}.mast .mono{font-weight:700}[hidden]{display:none!important}.lead{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin:14px 0 19px}.lead h2{font:700 1.15rem/1.6 var(--serif)}.lead p{max-width:80ch}.key{display:inline-block;background:var(--key);padding:1px 7px}.pick{display:grid;grid-template-columns:1fr 1fr;gap:22px}.pick label{display:flex;align-items:center;gap:9px;min-width:0}.pick select{background-color:#ffffff55;flex:1;min-width:0;font-weight:600}.pick strong{font:italic 700 1.65rem/1 Georgia}.ca{color:var(--a)}.cb{color:var(--b)}.panel{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(295px,1fr);gap:clamp(17px,3vw,44px);margin-top:22px}.pane{min-width:0}.heading{min-height:40px}.heading .wrap{gap:5px}.seg{padding:4px 11px;min-height:34px}.unit{color:#465d59;font-size:.91rem}canvas{display:block;width:100%;height:clamp(230px,30vh,370px);margin:7px 0 0;touch-action:pan-y;cursor:crosshair}#line{width:100%;display:block;margin:0 0 0 0;height:26px;cursor:ew-resize}.play{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.play select,.play button{min-height:37px}.play output{margin-left:auto}.track{margin:9px 0 11px;position:relative;display:flex;gap:6px;align-items:center;overflow:hidden}.track>div{width:100%;min-width:0}.track svg{height:98px;width:100%;display:block;overflow:visible}.track b,.cnt{font:600 .96rem/1.3 var(--mono)}.track .idx{font-family:var(--mono);font-size:.93rem}.read{gap:2px}.track+.track{padding-top:13px;border-top:1px solid var(--rule)}.read .lab{font-size:.94rem;font-weight:650}.blurb{margin-top:14px;font-size:.93rem;color:#465d59}.meter{margin-top:20px;padding:12px 0 15px;border-top:2px solid;border-bottom:1px solid}.meter .heading{min-height:30px}.measure{width:100%;border-collapse:collapse;text-align:right;margin:7px 0 0;table-layout:fixed}th,td{text-align:right;font-weight:normal;padding:5px 8px}th:first-child,td:first-child{text-align:left;width:7%}th{font-size:.88rem;line-height:1.2;color:#405652}td{font-size:1.02rem;font-weight:700}tr:nth-child(2n){background:#112f3407}.detail{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 0}.detail section{border-top:1px solid var(--rule);padding-top:10px}.detail p{margin:6px 0 0}.detail select{width:100%}#cutcanvas{display:block;width:100%;height:88px;margin:5px 0 0;cursor:default}.reading{font-size:.92rem}.num{font-variant-numeric:tabular-nums}
+:root{--ink:#122f34;--paper:#faf7ed;--a:#006f66;--b:#ba3b13;--key:#f4e886;--rule:#c4cac0;--mono:'Cascadia Mono',Consolas,monospace;--serif:Georgia,'Songti SC','Noto Serif CJK SC',SimSun,serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,'Microsoft YaHei',sans-serif}main{max-width:1280px;margin:auto;padding:18px clamp(12px,4vw,60px) 45px}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}button,select,input{font:inherit;color:inherit;accent-color:var(--a)}button,select{min-height:38px;font-size:.94rem;border:1px solid var(--rule);background:transparent;padding:6px 12px;border-radius:3px;cursor:pointer}button[aria-pressed=true],button:hover,button.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}button.primary:hover{background:var(--a)}:focus-visible{outline:3px solid #685be8;outline-offset:2px}select{appearance:none;padding-right:32px;max-width:100%;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(45deg,transparent 49%,currentColor 50% 69%,transparent 71%) calc(100% - 16px) center/6px 7px no-repeat,linear-gradient(135deg,transparent 30%,currentColor 32% 49%,transparent 51%) calc(100% - 10px) center/6px 7px no-repeat}option{color:var(--ink);background:var(--paper)}h1,h2,p{margin:0}h1{font:700 clamp(1.65rem,3.1vw,2.5rem)/1.35 var(--serif);letter-spacing:.04em}h2{font-size:1.04rem}.mast,.wrap,.heading,.read{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.mast,.heading,.read{justify-content:space-between}.mast{padding:0 0 13px;border-bottom:2px solid}.mast small,.mono,output,.count,td{font:500 .91rem/1.5 var(--mono);font-variant-numeric:tabular-nums}.mast b{font:italic 700 1.6rem/1 Georgia}.mast small{letter-spacing:.07em}.mast .mono{font-weight:700}[hidden]{display:none!important}.lead{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin:14px 0 19px}.lead h2{font:700 1.15rem/1.6 var(--serif)}.lead p{max-width:80ch}.key{display:inline-block;background:var(--key);padding:1px 7px}.pick{display:grid;grid-template-columns:1fr 1fr;gap:22px}.pick label{display:flex;align-items:center;gap:9px;min-width:0}.pick select{background-color:#ffffff55;flex:1;min-width:0;font-weight:600}.pick strong{font:italic 700 1.65rem/1 Georgia}.ca{color:var(--a)}.cb{color:var(--b)}.panel{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(295px,1fr);gap:clamp(17px,3vw,44px);margin-top:22px}.pane{min-width:0}.heading{min-height:40px}.heading .wrap{gap:5px}.seg{padding:4px 11px;min-height:34px}.unit{color:#465d59;font-size:.91rem}canvas{display:block;width:100%;height:clamp(230px,30vh,370px);margin:7px 0 0;touch-action:pan-y;cursor:crosshair}#line{width:100%;display:block;margin:0 0 0 0;height:26px;cursor:ew-resize}.play{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.play select,.play button{min-height:37px}.play output{margin-left:auto}.track{margin:9px 0 11px;position:relative;display:flex;gap:6px;align-items:center;overflow:hidden}.track>div{width:100%;min-width:0}.track svg{height:98px;width:100%;display:block;overflow:visible}.track b,.cnt{font:600 .96rem/1.3 var(--mono)}.track .idx{font-family:var(--mono);font-size:.93rem}.read{gap:2px}.track+.track{padding-top:13px;border-top:1px solid var(--rule)}.read .lab{font-size:.94rem;font-weight:650}.blurb{margin-top:14px;font-size:.93rem;color:#465d59}.meter{margin-top:20px;padding:12px 0 15px;border-top:2px solid;border-bottom:1px solid}.meter .heading{min-height:30px}.measure{width:100%;border-collapse:collapse;text-align:right;margin:7px 0 0;table-layout:fixed}th,td{text-align:right;font-weight:normal;padding:5px 8px}th:first-child,td:first-child{text-align:left;width:7%}th{font-size:.88rem;line-height:1.2;color:#405652}td{font-size:1.02rem;font-weight:700}tr:nth-child(2n){background:#112f3407}.detail{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 0}.detail section{border-top:1px solid var(--rule);padding-top:10px}.detail p{margin:6px 0 0}.detail select{width:100%}#cutcanvas{display:block;width:100%;height:88px;margin:5px 0 0;cursor:default}.reading{font-size:.92rem}.num{font-variant-numeric:tabular-nums}
 @media(max-width:850px){.panel{grid-template-columns:1fr}.tracks{display:grid;grid-template-columns:1fr 1fr;gap:22px}.tracks .heading,.tracks>.blurb{grid-column:1/-1}.tracks .heading{min-height:20px}.track,.track+.track{border:none;padding:0;margin:0}.tracks{gap:9px 24px}.lead{display:block}.lead h2{margin-bottom:7px}.pick{gap:11px}.detail{grid-template-columns:1fr}canvas{height:232px}.meter{margin-top:14px}th,td{padding:6px 4px}.tracks .blurb{margin-top:3px}.blurb{margin-top:10px}.panel{margin-top:14px}.track svg{height:91px}}
-@media(max-width:570px){.mast small{display:none}.mast svg{width:32px}.mast b{font-size:1.28rem}.mast .mono{font-size:.8rem}.play button,.play select,.seg{font-size:.885rem;min-height:34px}.play button,.seg{padding:4px 8px}.pick{grid-template-columns:1fr}.pick select{font-size:.91rem}.pick strong{width:18px}.tracks{gap:10px}.track svg{height:84px}.read{align-items:flex-start;flex-direction:column}.play{gap:6px}.play output{font-size:.85rem}.measure{table-layout:auto}.measure th{font-size:.855rem}.measure td{font-size:.925rem}.measure td,.measure th{padding:6px 2px}.measure th:first-child{width:12%;white-space:nowrap}.measure th{white-space:nowrap}.tracks .heading{flex-wrap:wrap}.tracks .heading .seg{padding:4px 7px}.qtr{display:none}.heading{gap:4px}.heading .wrap{flex-wrap:nowrap}.mast{gap:6px}.track b{font-size:.87rem}.cnt{font-size:.87rem}.lead{margin-bottom:13px}.panel{gap:14px}.read .lab,.unit{font-size:.88rem}canvas{height:214px}#tally{display:none}}
+@media(max-width:570px){.mast small{display:none}.mast b{font-size:1.28rem}.mast .mono{font-size:.8rem}.play button,.play select,.seg{font-size:.885rem;min-height:34px}.play button,.seg{padding:4px 8px}.pick{grid-template-columns:1fr}.pick select{font-size:.91rem}.pick strong{width:18px}.tracks{gap:10px}.track svg{height:84px}.read{align-items:flex-start;flex-direction:column}.play{gap:6px}.play output{font-size:.85rem}.measure{table-layout:auto}.measure th{font-size:.855rem}.measure td{font-size:.925rem}.measure td,.measure th{padding:6px 2px}.measure th:first-child{width:12%;white-space:nowrap}.measure th{white-space:nowrap}.tracks .heading{flex-wrap:wrap}.tracks .heading .seg{padding:4px 7px}.qtr{display:none}.heading{gap:4px}.heading .wrap{flex-wrap:nowrap}.mast{gap:6px}.track b{font-size:.87rem}.cnt{font-size:.87rem}.lead{margin-bottom:13px}.panel{gap:14px}.read .lab,.unit{font-size:.88rem}canvas{height:214px}#tally{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}@media print{.play,#line{display:none}body{background:white}.panel,.detail{break-inside:avoid}}
 </style>
 <main>
-<header class="mast"><div class="wrap"><svg viewBox="0 0 56 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M1 20 Q28 -9 55 20 Q28 49 1 20 M1 20H55"/><circle fill="#006f66" cx="28" cy="20" r="14"/><path fill="#f4e886" d="M28 7 Q29 19 41 20 Q29 21 28 33 Q27 21 15 20 Q27 19 28 7"/></svg><b>Δ</b><small>Motion curves</small></div><h1>路程与节拍</h1><span id="tally" class="mono"></span></header>
-<div class="lead"><h2 id="subject"></h2><p id="caption"></p></div>
+<header class="mast"><div class="wrap"><b>轨迹对照</b><small>Local comparison</small></div><h1>路程与节拍</h1><span id="tally" class="mono"></span></header>
+<div class="lead"><h2 id="subject"></h2><p id="lesson"></p></div>
 <div class="pick"><label class="ca"><strong>A</strong><select id="left" aria-label="轨迹 A"></select></label><label class="cb"><strong>B</strong><select id="right" aria-label="轨迹 B"></select></label></div>
 <div class="panel">
 <section class="pane">
@@ -120,7 +120,7 @@ const fmt=(x,d=1)=>Number.isFinite(x)?Number(x).toFixed(d).replace(/\.0+$/,''):'
 const real=()=>$('sync').value==='ms';
 function name(r){return [r.source,r.shot,r.anchor].join(' / ')}
 function makeSelect(e,text,val){e.add(new Option(text,String(val)))}
-let pos=0,mode='speed',linear=false,rail=false,points=[],playing=false,raf=0,stamp=0,forNow=0,total=0,active=[],steps=[],chart=null;
+let pos=0,mode='speed',linear=false,rail=false,points=[],playing=false,raf=0,stamp=0,forNow=0,total=0,active=[],steps=[],focus='',chart=null;
 function feature(r){
  const turn=mode==='angle',v=r.samples,units=turn?'°':'px';
  let d=[0],c=[];
@@ -221,16 +221,14 @@ function buildGlyph(q,i){
    }
    node('circle',{cx:170,cy:48,r:33,fill:'none',stroke:'currentColor',opacity:.4},g)
    const hand=node('g',{},g);
-   for(let b=0;b<5;b++){
-     node('path',{d:'M170 48 C157 42 159 25 170 14 C182 25 182 38 170 48Z',transform:'rotate('+(72*b)+' 170 48)',fill:b?'none':'currentColor',stroke:'currentColor','stroke-width':1.4},hand)
-   }
+   node('path',{d:'M170 48 V16 M164 24 L170 16 L176 24',stroke:'currentColor','stroke-width':2,fill:'none'},hand)
    node('circle',{cx:170,cy:48,r:4,fill:'#f4e886',stroke:'currentColor'},g)
    q.move=(j,a)=>hand.setAttribute('transform','rotate('+a+' 170 48)')
  }else{
    const d=q.xy.map(([x,y])=>fmt(x,2)+','+fmt(y,2)).join(' ');
    node('polyline',{points:d,fill:'none',stroke:'currentColor',opacity:.42,'stroke-width':1.3},g);
    q.xy.forEach(([x,y],j)=>{if(j===0||j===pairs.length-1||j%Math.ceil(pairs.length/60)===0)node('circle',{cx:x,cy:y,r:j===0||j===pairs.length-1?3.3:2,fill:j===0?'#faf7ed':'currentColor',stroke:'currentColor','stroke-width':1},g)});
-   let marker=node('g',{},g);node('circle',{cx:0,cy:0,r:10,fill:'#f4e886',stroke:'currentColor','stroke-width':1.5},marker);node('path',{d:'M-7 0 Q0 0 0 -7 Q0 0 7 0 Q0 0 0 7 Q0 0 -7 0 M-5 0 L0 -5 L5 0 L0 5 Z',fill:'currentColor'},marker)
+   let marker=node('g',{},g);node('circle',{cx:0,cy:0,r:10,fill:'#f4e886',stroke:'currentColor','stroke-width':1.5},marker);node('circle',{cx:0,cy:0,r:3,fill:'currentColor'},marker)
    q.move=(j,a)=>{let x=q.xy[j],y=q.xy[j+1]||x;marker.setAttribute('transform','translate('+(x[0]+(y[0]-x[0])*a)+' '+(x[1]+(y[1]-x[1])*a)+')')}
  }
  let bot=document.createElement('div');bot.className='read';q.value=document.createElement('span');q.value.className='cnt';q.digit=document.createElement('span');q.digit.className='lab';
@@ -270,7 +268,7 @@ function setup(){
  $('axis').textContent=(real()?'横轴按各段首帧起算，较短的一段到末帧就停。':'横轴按时长归一，短片放慢至两段同时走完。')+(ratio?'线是累计比例，点是取样时刻。':'阶梯是每一小步的平均速度。')+(rotate?'顺逆方向按输入角度符号。':'');
  $('summary').textContent=rotate?'累计转角':'累计路程';
  $('metric').textContent=rotate?'取每步转角绝对值之和，单位 °':'取各步长度之和，单位 px';
- $('hand').textContent=(linear?'相邻样点之间匀速内插。':'图示按原始采样跳到下一格。')+(rotate?'实心瓣指示朝向，零度在上。':rail?'将总路程拉直成同样长度，只看哪一段先走完。':'两条路径各自缩放以便看清方向。')+' 读数对应当前格到下一格。末帧沿用上一步。';
+ $('hand').textContent=(linear?'相邻样点之间匀速内插。':'图示按原始采样跳到下一格。')+(rotate?'指针表示朝向，零度在上。':rail?'将总路程拉直成同样长度，只看哪一段先走完。':'两条路径各自缩放以便看清方向。')+' 读数对应当前格到下一格。末帧沿用上一步。';
  $('viewTitle').textContent=rotate?'角度示意':rail?'同路程比较':'移动轨迹';
  $('explain').textContent='首尾两列各量一百毫秒，中间各列从起点累计。窗边落在两次采样之间时按时间插值。'+(points.some(q=>q.r.s<.2)?'此处有短段，优先比较时间分位。':'')+(points.some(q=>!q.z)?'静止段没有路程占比。':'');
  $('stats').replaceChildren();
@@ -302,7 +300,7 @@ function drawCut(){
 }
 function custom(){
  $('cut').hidden=!J.length;$('help').style.gridColumn=J.length?'':'1 / -1';
- $('subject').textContent='双轨对看';$('caption').textContent='先回答哪一条先到，哪一条还会继续。图中两段从各自的起点计时。切口的时间顺序单独读。';
+ $('subject').textContent='双轨对看';$('lesson').textContent='先回答哪一条先到，哪一条还会继续。图中两段从各自的起点计时。切口的时间顺序单独读。';
 }
 function init(){
  $('tally').textContent=V.length+' 段  /  '+J.length+' 处接镜';
@@ -341,5 +339,5 @@ init();
 </script></html>'''
 if __name__=='__main__':
     try:main()
-    except (OSError,ValueError,KeyError,csv.Error,OverflowError)as exc:
-        print('error:',exc,file=sys.stderr);sys.exit(2)
+    except (OSError,ValueError,KeyError,csv.Error,OverflowError,TypeError,AttributeError):
+        print('Check the CSV fields, anonymous labels, timestamps and output location.',file=sys.stderr);sys.exit(2)

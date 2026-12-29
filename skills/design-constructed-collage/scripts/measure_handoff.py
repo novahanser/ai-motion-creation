@@ -1,7 +1,9 @@
 """Measure velocity at each side of an edit. Python 3.9+, standard library.
 Input is a UTF-8 CSV, one point per displayed frame. Units are px and seconds.
 Columns source,shot,anchor,frame,t,x,y,status. 'ok' means a measured point.
-Use another source name for a designed pivot, estimated track or inferred path.
+Use anonymous short IDs for source, shot and anchor. Assign a separate ID
+for a designed pivot, estimated track or inferred path. Only the declared
+columns can enter exported results.
 Optional columns span,angle measure the visible width and the UNWRAPPED angle.
 All numbers refer to the same centre, not a changing bounding box. Missing
 frames/occlusion/bad confidence break a run rather than creating a long jump.
@@ -20,11 +22,16 @@ def read(path):
         if not r.fieldnames or any(k not in r.fieldnames for k in FIELDS):
             raise ValueError('need '+','.join(FIELDS))
         return list(r)
+def label(value):
+    text=(value or '').strip()
+    if (not text or len(text)>80 or not text.isprintable()
+            or any(c in text for c in '/\\:@') or text[0] in '=+-'):
+        raise ValueError('use a short, anonymous label without paths or contact details')
+    return text
 def groups(rows):
     tracks=defaultdict(list);seen=set()
     for row in rows:
-        key=tuple(row[k].strip()for k in FIELDS[:3])
-        if any(not x for x in key):raise ValueError('missing source / shot / anchor')
+        key=tuple(label(row[k]) for k in FIELDS[:3])
         n=int(row['frame']);stamp=finite(row['t'])
         if (key,n)in seen:raise ValueError('two observations for the same frame')
         seen.add((key,n))
@@ -37,7 +44,7 @@ def groups(rows):
     for key,points in tracks.items():
         run=[];last=None;counter=0
         for n,t,vals in sorted(points):
-            if last and t<=last[1]:raise ValueError('non-increasing presentation time in '+str(key))
+            if last and t<=last[1]:raise ValueError('non-increasing presentation time')
             if (last and n>last[0]+1) or not vals:
                 if run:
                     counter+=1
@@ -84,11 +91,14 @@ def joins(spans, requests):
     starts={(z['source'],z['shot'],z['anchor'],z['f0']):z for z in spans}
     ends={(z['source'],z['shot'],z['anchor'],z['f1']):z for z in spans}
     results=[]
-    for r in requests:
+    for row in requests:
         try:
+            r={k:label(row[k]) for k in ('source','exit','out_key','enter','in_key')}
+            for key in ('first','last'):
+                r[key]=str(int(row[key]))
             a=ends[r['source'],r['exit'],r['out_key'],int(r['last'])]
             b=starts[r['source'],r['enter'],r['in_key'],int(r['first'])]
-        except (KeyError,ValueError) as e:raise ValueError('join must name a measured end and a measured start: '+str(e)) from None
+        except (KeyError,ValueError,TypeError):raise ValueError('join must name a measured end and a measured start') from None
         if a is b:raise ValueError('pair two different runs')
         ux,uy=a['last_v'];vx,vy=b['first_v']
         turn=None
@@ -148,6 +158,6 @@ def main():
     else:print(json.dumps((dict(spans=spans,joins=paired) if args.joins else spans),indent=2,ensure_ascii=False))
 if __name__=='__main__':
     try:main()
-    except (OSError,ValueError,KeyError,csv.Error) as e:
-        print('error:',e,file=sys.stderr)
+    except (OSError,ValueError,KeyError,csv.Error,TypeError,AttributeError):
+        print('Check the file, CSV fields, anonymous labels, timestamps and output location.',file=sys.stderr)
         sys.exit(2)

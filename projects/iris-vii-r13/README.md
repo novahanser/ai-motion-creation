@@ -1,6 +1,9 @@
-# magical, very magical world 片段测试
+# 《magical, very magical world》片段测试
 
 **简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+
+**制作工具**　Python / OpenGL<br>
+关联 Skill · [构成拼贴](../../skills/design-constructed-collage/SKILL.md) · [图形动效](../../skills/compose-graphic-motion/SKILL.md) · [音乐分镜](../../skills/direct-rhythm-pv/SKILL.md)
 
 [![星を配る日 · 花眼、燕子与十二枚投递印记](covers/IRIS-VII-R13-16x9.jpg)](covers/IRIS-VII-R13-16x9.jpg)
 

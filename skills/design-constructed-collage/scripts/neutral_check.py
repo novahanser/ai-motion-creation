@@ -29,7 +29,7 @@ def load(p):
 def main():
     print("| 文件 | 中性冷暖(R-B) | 中性饱和中位 | Y' p2 / p50 / p98 | 近白% | 近黑% | 强调色% | 强调饱和中位 | 强调明度中位 | 强调平均色 |")
     print("|---|---|---|---|---|---|---|---|---|---|")
-    for p in sys.argv[1:]:
+    for index, p in enumerate(sys.argv[1:], 1):
         a = load(p)
         n = a / 255
         mx = n.max(-1)
@@ -48,7 +48,7 @@ def main():
             acv = f"{np.median(mx[acc]):.2f}"
         else:
             hx, acs, acv = "-", "-", "-"
-        name = p.replace("\\", "/").split("/")[-1]
+        name = f"图 {index}"
         print(f"| {name} | {rb:+.1f} | {nsat:.3f} | {p2:.2f} / {p50:.2f} / {p98:.2f} | "
               f"{(y >= 0.93).mean()*100:.1f} | {(y <= 0.08).mean()*100:.1f} | {acc.mean()*100:.1f} | {acs} | {acv} | {hx} |")
 

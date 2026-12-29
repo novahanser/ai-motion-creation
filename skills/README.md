@@ -12,10 +12,13 @@
 | [longscroll-collage-motion](longscroll-collage-motion/SKILL.md) | 规划横向长卷的版面、视口停靠点和跨屏衔接。 | 长卷缩图、视口表与接缝检查 | [.skill](../downloads/skills/longscroll-collage-motion.skill?raw=true) |
 | [ae-motion-craft](ae-motion-craft/SKILL.md) | 在 After Effects 搭建可编辑工程，接入 Blender 分层并验证交付。 | 可编辑合成、渲染检查与工程收集 | [.skill](../downloads/skills/ae-motion-craft.skill?raw=true) |
 | [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | 用中性铬、钴蓝和白色光核设计主视觉与材质分层。 | 主视觉、材质与光照分层方案 | [ZIP](../downloads/skills/chrome-light-core.zip?raw=true) |
-| [design-constructed-collage](design-constructed-collage/SKILL.md) | 组织主体、剪影与负形，为不同画幅重排海报和封面。 | 静态版面、多比例成图与分层稿 | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
+| [design-constructed-collage](design-constructed-collage/SKILL.md) | 用剪影、负形和交叠组织拼贴，按画幅重排海报与封面。 | 多画幅版面、图层清单与密度检查 | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
+| [stylize-key-visual](stylize-key-visual/SKILL.md) | 精修既有主视觉的文字、线条和边缘，用差值图核对改动范围。 | 局部修改单、前后对照与差值图 | [ZIP](../downloads/skills/stylize-key-visual.zip?raw=true) |
 | [compose-graphic-motion](compose-graphic-motion/SKILL.md) | 为既定镜头编排图层关键帧、读数停留、遮罩和局部转场。 | 图层动作表、关键帧与局部预览 | [ZIP](../downloads/skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](direct-rhythm-pv/SKILL.md) | 按音乐段落安排分镜、景别、相机运动和镜头间的速度衔接。 | 分镜表、音乐切点与运镜方案 | [ZIP](../downloads/skills/direct-rhythm-pv.zip?raw=true) |
 | [ice-motion-design](ice-motion-design/SKILL.md) | 调整字组与固定横窗内的运动，叠加渐进霜纹并导出 AE 轨迹。 | 逐帧 CSV、AE 空对象与五套 LUT | [ZIP](../downloads/skills/ice-motion-design.zip?raw=true) |
+
+从构图开始可选 [构成拼贴](design-constructed-collage/SKILL.md)。已有成图、只需修改文字和局部边缘时可选 [主视觉精修](stylize-key-visual/SKILL.md)。两份 Skill 都可单独使用，成图见[《构成设计》](../projects/composition-design/README.md)。
 
 如果分镜和相机轨迹已经确定，用 `compose-graphic-motion` 调整图层。需要按音乐重排镜头时选 `direct-rhythm-pv`。只需比较成片时选 `motion-design-judgment`。需要现成的运动曲线、霜纹或调色表时选 `ice-motion-design`。
 
@@ -27,7 +30,7 @@
 2. 按目录安装时，解压后将完整的同名目录放进工具的技能目录。确认 `SKILL.md` 直接位于该目录内，保留随附的指南、脚本和界面配置。
 3. 按名称调用。阅读设计说明无需安装其他软件。运行脚本时按相应指南准备依赖，在所选 Skill 目录执行命令。
 
-[核对八个下载包的 SHA-256](../downloads/skills/SHA256SUMS.txt)。
+[核对九个下载包的 SHA-256](../downloads/skills/SHA256SUMS.txt)。
 
 ## 使用许可
 

@@ -8,14 +8,15 @@
 
 | 项目 | 文件与格式 | 大小 | 用途 | 校验 |
 | --- | --- | --- | --- | --- |
+| [《构成设计》](../projects/composition-design/README.md) | [原图 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/composition-design/composition-design-png.zip) | 27.0 MB | 《飛杼》《析出》《接線》与《架線》蓝底、浅底两款，共五张 PNG | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/composition-design/SHA256SUMS.txt) |
 | [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | 215 MB | 成片、源码、分层素材、AE 运镜台、封面和 Skill | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
 | [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [带声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | 33.7 MB | 29.13 秒，1920 × 1080、30 fps，AAC 双声道 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
 | [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | 28.4 MB | 16∶9 与 4∶3 的 PNG 原图和 JPEG 预览 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
 | [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [独立 Skill ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | 2.17 MB | 六套运动控制器、离线曲线页和五套 LUT | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
-| [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | 88.9 MB | 源码、图版、三份 Skill 和离线对照页 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
-| [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [无声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 43.6 MB | 38.7 秒，1920 × 1080、30 fps | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
-| [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | 19.9 MB | 16∶9 与 4∶3 的 PNG 和 JPEG | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
-| [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [Skill 合集 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | 151 KB | 平面拼贴、图形动效和音乐分镜 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
+| [《magical, very magical world》片段测试](../projects/iris-vii-r13/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | 88.9 MB | 源码、图版、三份 Skill 和离线对照页 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
+| [《magical, very magical world》片段测试](../projects/iris-vii-r13/README.md) | [无声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 43.6 MB | 38.7 秒，1920 × 1080、30 fps | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
+| [《magical, very magical world》片段测试](../projects/iris-vii-r13/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | 19.9 MB | 16∶9 与 4∶3 的 PNG 和 JPEG | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
+| [《magical, very magical world》片段测试](../projects/iris-vii-r13/README.md) | [Skill 合集 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | 151 KB | 平面拼贴、图形动效和音乐分镜 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [《大地の閾を探して》](../projects/looking-for-edge-of-ground/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) | 1.84 GB | AE、Blender 与 25 套代理序列 | — |
 | [《GAME CHANGER》图层版](../projects/game-changer/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) | 21.4 MB | 可编辑图层、序列、音频和报告 | — |
 | [《Exoplanetary Mirage》动态设计小样](../projects/exoplanetary-mirage/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/exoplanetary-mirage-v6/Exoplanetary_Mirage_v6.zip) | 1.11 GB | AE 小样、素材和六个字体文件 | — |
@@ -29,7 +30,7 @@
 
 ## Skill
 
-[选用与安装](../skills/README.md) · [八个独立包的 SHA-256](skills/SHA256SUMS.txt)
+[选用与安装](../skills/README.md) · [九个独立包的 SHA-256](skills/SHA256SUMS.txt)
 
 | Skill | 独立下载 | 大小 | 典型交付 |
 | --- | --- | --- | --- |
@@ -37,7 +38,8 @@
 | [longscroll-collage-motion](../skills/longscroll-collage-motion/SKILL.md) | [longscroll-collage-motion.skill](skills/longscroll-collage-motion.skill?raw=true) | 3.80 KB | 长卷缩图、视口表与接缝检查 |
 | [ae-motion-craft](../skills/ae-motion-craft/SKILL.md) | [ae-motion-craft.skill](skills/ae-motion-craft.skill?raw=true) | 83.3 KB | 可编辑合成、渲染检查与工程收集 |
 | [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | 主视觉、材质与光照分层方案 |
-| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.0 KB | 静态版面、多比例成图与分层稿 |
+| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 76.1 KB | 多画幅版面、图层清单与密度检查 |
+| [stylize-key-visual](../skills/stylize-key-visual/SKILL.md) | [stylize-key-visual.zip](skills/stylize-key-visual.zip?raw=true) | 33.1 KB | 局部修改单、前后对照与差值图 |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) | 42.8 KB | 图层动作表、关键帧与局部预览 |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) | 59.3 KB | 分镜表、音乐切点与运镜方案 |
 | [ice-motion-design](../skills/ice-motion-design/SKILL.md) | [ice-motion-design.zip](skills/ice-motion-design.zip?raw=true) | 2.17 MB | 逐帧 CSV、AE 空对象与五套 LUT |

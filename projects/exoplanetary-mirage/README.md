@@ -1,6 +1,9 @@
 # 《Exoplanetary Mirage》动态设计小样
 
-**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+**简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+
+**制作工具**　After Effects<br>
+关联 Skill · [动效评审](../../skills/motion-design-judgment/SKILL.md)
 
 这份 AI 辅助制作的动态设计小样取自《Exoplanetary Mirage》的音乐片段。After Effects 主合成约 20.4 秒，1920 × 1080、24 fps。
 
@@ -26,7 +29,3 @@
 ## 署名与使用
 
 原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。音乐、字体和插件按各自条款使用。
-
----
-
-English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

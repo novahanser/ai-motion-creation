@@ -1,6 +1,9 @@
 # 《rollback/Q》动态设计复刻练习
 
-**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+**简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
+
+**制作工具**　After Effects<br>
+关联 Skill · [长卷拼贴](../../skills/longscroll-collage-motion/SKILL.md)
 
 这是 [rollback/Q](https://www.bilibili.com/video/BV1Wb8p62ErY/) 的非官方长卷动态设计练习。可以直接打开收集好的 After Effects 工程，也可以阅读仓库里的重建脚本与拆解记录。
 
@@ -33,7 +36,3 @@
 项目仅供学习交流，禁止商业使用。Claude 完成了逐帧拆解、测量、After Effects 工程搭建和渲染。部分图像素材由 ImageGen 参考原片画面重绘，未直接截取原片画面。
 
 转发前请检查工程、收集报告和重建 JSON 中的本地路径。原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。
-
----
-
-English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

@@ -3,7 +3,7 @@
 Inputs are aligned lossless RGB PNGs and a layout describing the geometry
 at source size. Coordinates begin at the outer top-left corner. Pixel centers
 are i + 0.5. Lines are sampled against two neighboring half-pitch gaps.
-Choose a local contrast limit using a calibration patch, then check visually.
+Choose a contrast threshold for the intended display, then check visually.
 A passing probe is NOT a claim about legibility or viewer attention.
 """
 import argparse, json, math
@@ -152,11 +152,11 @@ def main():
     try:
         layout=json.loads(a.layout.read_text('utf-8-sig'))
         report=check((from_file(f) for f in a.frames),layout,a.widths,a.cut,a.phase_divisor)
-        report['files']=[f.name for f in a.frames]
+        report['files']=[f'frame-{i}' for i in range(1,len(a.frames)+1)]
         out=json.dumps(report,indent=2,allow_nan=False)
         if a.out:
             a.out.parent.mkdir(parents=True,exist_ok=True)
             a.out.write_text(out+'\n',encoding='utf8')
         print(out)
-    except (ValueError,TypeError,KeyError,IndexError,OverflowError,AttributeError,OSError,cv2.error) as e:p.error(str(e))
+    except (ValueError,TypeError,KeyError,IndexError,OverflowError,AttributeError,OSError,cv2.error):p.error('Check the file, layout, sample bounds and output location.')
 if __name__=='__main__':main()

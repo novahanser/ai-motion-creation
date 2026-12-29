@@ -53,7 +53,7 @@ def main():
                 print(f"    格 ({gx},{gy})：{c}")
     if 存:
         Image.fromarray((m * 255).astype(np.uint8)).save(存)
-        print("差值图存到", 存)
+        print("已保存差值图")
 
 
 if __name__ == "__main__":
